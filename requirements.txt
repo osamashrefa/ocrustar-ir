@@ -1,0 +1,3 @@
+pyusb>=1.2
+# Optional: bundles a libusb backend so pyusb works without a system libusb.
+libusb-package
